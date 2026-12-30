@@ -1,0 +1,9 @@
+secrets.h
+key.h
+test/*.pem
+build/
+__pycache__/
+phone_agent/test_target.h
+test/venv/
+local.sh
+build_retry.sh
